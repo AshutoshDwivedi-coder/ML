@@ -54,6 +54,17 @@ in Colab, straight from your repo):
 | `notebooks/w07_action_playbook.ipynb` | ML-10 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AshutoshDwivedi-coder/ML/blob/main/work/notebooks/w07_action_playbook.ipynb?flush_cache=true) | ☐ |
 | `notebooks/capstone.ipynb` | ML-11 (the paper mirrors it) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AshutoshDwivedi-coder/ML/blob/main/work/notebooks/capstone.ipynb?flush_cache=true) | ☐ |
 | closing section of `notebooks/capstone.ipynb` | ML-12 — 5-min demo outline + social-post cut + employer-facing summary | (same notebook, last markdown cells) | ☐ |
+## Assignment Progress
+
+- [ ] ML-02 - Research Question
+- [ ] ML-03 - ML Task Framing
+- [ ] ML-04 - Data Contract
+- [ ] ML-07 - Baseline Score
+- [ ] ML-08 - Model
+- [ ] ML-09 - Validation Audit
+- [ ] ML-10 - Action Playbook
+- [ ] ML-11 - Capstone
+- [ ] ML-12 - Closing Section
 
 When your paper is deployed, put its exact URL in `../submission/paper_url.txt` (one line).
 ML-12 lives in your capstone notebook's closing markdown cells — it's the smallest card and
